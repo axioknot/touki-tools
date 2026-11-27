@@ -1,0 +1,13 @@
+__pycache__/
+data/
+derived/
+*.xlsx
+records.jsonl
+manifest.json
+runs.jsonl
+touki_annual.csv
+touki_annual_region.csv
+touki_monthly.csv
+touki_monthly_region.csv
+touki_report.html
+touki_notify.txt
